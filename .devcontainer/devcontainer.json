@@ -25,7 +25,7 @@
     // its own, but one that lives only in your shell is not, in which case run the same
     // docker build by hand first and reopen: VS Code then finds the image already there.
     "image": "ghcr.io/isl-org/kernelfoundry:latest",
-    // "initializeCommand": ["docker", "build", "-f", "docker/Dockerfile", "-t", "kernelfoundry:local", "https://github.com/isl-org/kernelfoundry.git#main"],
+    // "initializeCommand": ["docker", "build", "-f", "docker/Dockerfile", "-t", "kernelfoundry:local", "https://github.com/intel/kernelfoundry.git#main"],
     // "image": "kernelfoundry:local",
     "runArgs": [
         // The Intel GPU. Container creation fails on a machine without /dev/dri.
