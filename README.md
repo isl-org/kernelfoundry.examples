@@ -1,6 +1,6 @@
 # KernelFoundry Dev Container Example
 
-A ready-to-run [KernelFoundry](https://github.com/isl-org/kernelfoundry) task: a naive SYCL
+A ready-to-run [KernelFoundry](https://github.com/intel/kernelfoundry) task: a naive SYCL
 matrix multiplication kernel that the algorithm rewrites, benchmarks and profiles on your
 Intel GPU. Everything it needs — oneAPI, PyTorch XPU, unitrace, VTune — lives in a container
 image, so nothing is installed on your machine.
